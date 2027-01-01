@@ -19,3 +19,7 @@ Prebuilt packages for macOS, Windows, and Linux are published on [GitHub Release
 ## License
 
 Source code is licensed under the **MIT License** (see [`LICENSE`](LICENSE)). Third-party assets follow [`CREDITS.txt`](CREDITS.txt).
+
+## Map download (FastDL)
+
+On join, the server announces the map file (`url`, `sha256`, `size`) via `Control::MapFile` and the client downloads it over HTTP(S) from FastDL and verifies its SHA-256 before loading.
